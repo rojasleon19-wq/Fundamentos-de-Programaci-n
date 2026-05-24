@@ -1,3 +1,7 @@
+#Nombre: Juan Diego Rojas Leon
+#Grupo: 213022_288
+#Programa: Ingeniería de Sistemas
+#Código fuente: Autoría propia
 # [ID, Nombre, Stock actual, Stock mínimo]
 inventario = [
     [1, "Celulares", 35, 50],
